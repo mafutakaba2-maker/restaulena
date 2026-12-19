@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Restaurant lena - 3 étoiles</title>
+</head>
+<body>
+    <div id="bloc1">
+        <div class="container">
+            <header class="header">
+                <a class="brand-link" href="#accueil" aria-label="Restaurant Lena, accueil">
+                    <img src="images/RestauLena-logo.png" alt="Restaurant Lena">
+                </a>
+                <button class="menu-toggle" type="button" aria-controls="main-menu" aria-expanded="false" aria-label="Ouvrir le menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav class="main-nav" aria-label="Navigation principale">
+                    <ul id="main-menu">
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#apropos">À propos</a></li>
+                        <li><a href="#services">Nos services</a></li>
+                        <li><a href="#reservation">Réserver</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </header>
+        </div>
+    </div>
+    <div id="accueil">
+    <div id="bloc2">
+        <div class="container">
+            <h1>Savourer le meilleur de <br> la cuisine <span>congolaise </span> et <span> d'ailleurs</span></h1>
+            <a href="#reservation">Réserver maintenant</a>
+        </div>
+        </div>
+    </div>
+    <div id="bloc3">
+
+        <div class="container">
+            <div class="apropos" id="apropos">
+                <div class="ap-text">
+                    <h2>A propos de <span>nous</span></h2>
+                    <p> 
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam veritatis culpa qui amet necessitatibus ipsum earum inventore vero, eligendi quasi debitis minima. Rerum, voluptate asperiores ipsa vel ea provident consequuntur?
+                    </p>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima quaerat aut rerum sint iusto velit provident eligendi tempora amet harum dignissimos temporibus modi similique doloribus odio pariatur ratione, molestiae est.</p>
+                </div>
+                <img src="images/apropos.jpg" alt="">
+            </div>
+        </div>
+    </div>
+    <section id="services" class="section">
+        <div class="container">
+            <div class="section-heading">
+                <h2>Nos <span>services</span></h2>
+                <p>Un voyage gourmand entre les saveurs du Congo, du Liban et d’Europe.</p>
+            </div>
+            <div class="service-cards">
+                <article class="service-card">
+                    <img src="images/cuisine congolaise.jpg" alt="Plat de cuisine congolaise">
+                    <div class="service-card-content">
+                        <h3>Cuisine congolaise</h3>
+                        <p>Retrouvez les recettes généreuses et les saveurs authentiques du Congo.</p>
+                    </div>
+                </article>
+                <article class="service-card">
+                    <img src="images/cuisine libanaise.jpg" alt="Plat de cuisine libanaise">
+                    <div class="service-card-content">
+                        <h3>Cuisine libanaise</h3>
+                        <p>Découvrez une cuisine parfumée, conviviale et pleine de fraîcheur.</p>
+                    </div>
+                </article>
+                <article class="service-card">
+                    <img src="images/cuisine europééene.jpg" alt="Plat de cuisine européenne">
+                    <div class="service-card-content">
+                        <h3>Cuisine européenne</h3>
+                        <p>Savourez des classiques européens préparés avec soin et gourmandise.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+    <section id="reservation" class="section reservation-section">
+        <div class="container reservation-layout">
+            <div class="section-heading reservation-intro">
+                <h2>Réservez votre <span>table</span></h2>
+                <p>Envoyez-nous votre demande de réservation. Nous serons ravis de vous accueillir.</p>
+            </div>
+            <form class="reservation-form" method="post">
+                <div class="form-row">
+                    <label for="nom">Nom complet</label>
+                    <input type="text" id="nom" name="nom" autocomplete="name" required>
+                </div>
+                <div class="form-row">
+                    <label for="email">Adresse e-mail</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                </div>
+                <div class="form-row">
+                    <label for="telephone">Téléphone</label>
+                    <input type="tel" id="telephone" name="telephone" autocomplete="tel" required>
+                </div>
+                <div class="form-row form-row-split">
+                    <div>
+                        <label for="date">Date</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div>
+                        <label for="heure">Heure</label>
+                        <input type="time" id="heure" name="heure" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <label for="personnes">Nombre de personnes</label>
+                    <input type="number" id="personnes" name="personnes" min="1" max="20" value="2" required>
+                </div>
+                <button type="submit">Demander une réservation</button>
+                <p class="form-note">La réception des demandes nécessite la connexion à un service de réservation.</p>
+            </form>
+        </div>
+    </section>
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-heading">
+                <h2>Nous <span>contacter</span></h2>
+                <p>Une question ? Contactez-nous, nous serons heureux de vous répondre.</p>
+            </div>
+            <div class="contact-details">
+                <div>
+                    <h3>Adresse</h3>
+                    <p>Adresse du restaurant à compléter</p>
+                </div>
+                <div>
+                    <h3>Téléphone</h3>
+                    <p>Numéro de téléphone à compléter</p>
+                </div>
+                <div>
+                    <h3>E-mail</h3>
+                    <p>Adresse e-mail à compléter</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h2>Restaurant <span>Lena</span></h2>
+                <p>Les saveurs congolaises, libanaises et européennes réunies à votre table.</p>
+            </div>
+            <nav class="footer-nav" aria-label="Navigation de pied de page">
+                <a href="#accueil">Accueil</a>
+                <a href="#services">Nos services</a>
+                <a href="#reservation">Réservation</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; Restaurant Lena. Tous droits réservés.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
